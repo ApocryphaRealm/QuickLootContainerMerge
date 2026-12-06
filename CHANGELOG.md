@@ -9,6 +9,7 @@ Rule 61: this mod's own history, kept beside the code it describes.
 - Setting bMixBodiesAndContainers (default off, as 1.0.0): on, a body also lists the containers nearby and a container the bodies, in one list. Locked containers, merchant chests, the player's own storage, summoned creatures and everything else 1.0.0 left out still stay out. On the page as 'Mix bodies and containers'.
 
 ### Changed
+- Built without link-time optimisation (Bitdefender on VirusTotal flags DLLs built with it); no change to how the mod works.
 - Debug logging: every reference found in range is logged at debug as merged (body or container, and whether it is the other kind) or left out with its reason (the other kind while mixing is off, would be stolen, locked, merchant chest...), each would-be-stolen row dropped is logged, and the list summary names both settings. DevBench qcm.control reports mixBodiesAndContainers, includeStealing and stealRowsDropped, and op=set takes both new keys. The two labels and tooltips are in all eleven languages.
 
 ## 1.0.0 - 2026-11-04 - working
