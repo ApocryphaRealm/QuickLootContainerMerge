@@ -2,7 +2,7 @@
 
 Rule 61: this mod's own history, kept beside the code it describes.
 
-## 1.1.0 - 2026-11-06 - untested
+## 1.1.0 - 2026-11-06 - working
 
 ### Added
 - Setting bIncludeStealing (default on, as 1.0.0): off, a nearby container that belongs to someone else adds nothing, and any other merged row that would be stealing is dropped, so nothing in the merged part of the list is red. What the crosshair is on stays QuickLoot IE's own list. On the page as 'Include items you'd have to steal'.
